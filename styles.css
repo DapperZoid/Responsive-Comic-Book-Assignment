@@ -1,0 +1,155 @@
+/* TODO: Make this responsive! */
+body {
+    background-color: #fff8dc;
+}
+
+h1 {
+    border-top: 2px solid rosybrown;
+    border-bottom: 2px solid rosybrown;
+    padding: 8px 4px;
+    font-family: Baskerville Old Face,serif;
+    font-size: 2.0em;
+    color: #8d5152;
+    line-height: 1.5em;
+}
+
+img {
+    display: block;
+    width: 30%;
+}
+
+p {
+    margin: 30px;
+}
+
+footer {
+    font-weight: bold;
+    text-align: center;
+}
+
+
+
+/* Media Queries */
+
+/* Mobile */
+@media screen and (max-width: 480px){
+ 
+    header img {
+        width: 100%;
+    }
+
+    h1 {
+        background-color: #ffe3c3;
+        color: #8d5152;
+        text-align: center;
+    }
+
+    .size1 {
+        width: 100%;
+    }
+
+    .size2, .size3 {
+        display: none;
+    }
+
+    p{
+        margin: 0.2rem 0.2rem 0.7rem;
+    }
+
+}
+
+/* Tablet */
+@media screen and (min-width: 480px) and (max-width: 960px) {
+    
+    header img {
+        margin: auto;
+    }
+
+    h1 {
+        background-color: #fffef8;
+    }
+
+    #sheet div {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 5px;
+    }
+
+    .panel {
+        width: 100%;
+    }
+
+    p {
+        margin-left: 4.5rem;
+    }
+
+}
+
+/* Desktop */
+@media screen and (min-width: 960px) {
+
+    header img {
+        margin: auto;
+    }
+    
+    #sheet {
+        margin-bottom: 20px;
+    }
+
+    #sheet h1 {
+        background-color: #cc5c5c;
+        color: #fffef8;
+        border-bottom: 0;
+    }
+
+    #sheet div{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 5px;
+        background-color: #cc5c5c;
+    }
+
+    .panel {
+        width: 100%;
+        margin-bottom: 10px;  
+    }
+
+    article h1 {
+        background-color: #fffef8;
+    }
+
+    article div {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    p {
+        margin: 0.5rem;
+    }
+
+}
+
+/* Print */
+@media print {
+
+    h1 {
+        border: 0;
+        margin: 0 2rem;
+    }
+
+    #sheet div {
+        display: flex;
+        align-items: last baseline;
+        justify-content: space-between;
+        margin: 0 2rem;
+    }
+
+    .panel {
+        width: 100%;
+    }
+
+    p {
+        margin-top: 0;
+    }
+
+}
